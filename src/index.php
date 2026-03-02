@@ -7,30 +7,17 @@
 </head>
 <body>
     <?php
-        // $nome = "José Silva";
-        // $idade = 18;
-        // $salario = 3500.77;
-        // $casado = false;
-        // $habilitado = true;
-        // $cursos = ["php","bd","front-end"];
-        // var_dump(
-        //     $nome,
-        //     $idade,
-        //     $salario,
-        //     $casado,
-        //     $habilitado,
-        //     $cursos
-        // );
-        // $cursos = 10;
-        // var_dump($cursos);
+        $pessoa = [
+            'cpf' => 12312323,
+            'nome' => 'Amanda Silvério',
+            'idade' => 33,
+            'sexo' => 'F',
+            'salario' => 10666.77,
+            'habilitado' => true,
+            'casado' => false
+        ];
 
-        $result = 0.1 + 0.2;
-        echo "<h1>".number_format($result,20)."</h1>";
-        if($result == 0.3)
-            echo "Igual";
-        else
-            echo "Diferente";
-
+        var_dump($pessoa);
     ?>
 </body>
 </html>
