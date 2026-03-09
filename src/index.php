@@ -7,17 +7,48 @@
 </head>
 <body>
     <?php
-        $pessoa = [
-            'cpf' => 12312323,
-            'nome' => 'Amanda Silvério',
-            'idade' => 33,
-            'sexo' => 'F',
-            'salario' => 10666.77,
-            'habilitado' => true,
-            'casado' => false
-        ];
+        // class Pessoa{
+        //     public $cpf;
+        //     public $nome;
+        //     public $idade;
+        //     public $sexo;
+        //     public $salario;
+        //     public $habilitado;
+        //     public $casado;
+        // }
 
-        var_dump($pessoa);
+        // $objPessoa = new Pessoa();
+        // $objPessoa->cpf = 12312323;
+        // $objPessoa->nome = 'Amanda Silvério';
+        // $objPessoa->idade = 33;
+        // $objPessoa->sexo = 'F';
+        // $objPessoa->salario = 10666.77;
+        // $objPessoa->habilitado = true;
+        // var_dump($objPessoa);
+
+        // $x = "5";
+        // $y = "10";
+
+        // $z = $x + $y;
+        // echo "<h1>O valor de z é {$z}</h1>";
+
+        // $z = $x . $y;
+        // echo "<h1>O valor de z é {$z}</h1>";
+
+        // $nome = "José";
+        // $sobreNome = "Silva";
+
+        // $nomeCompleto = $nome." ".$sobreNome;
+
+        // echo "<h2>O nome completo é {$nomeCompleto}</h2>";
+
+        // $nome = 'Armando';
+
+        // echo "\n".'<p>Seja bem vindo '.$nome.' a nossa escola';
+        // echo "\n<br>\nSeja bem \n vindo $nome a nossa escola</p>";
+
+
+
     ?>
 </body>
 </html>
